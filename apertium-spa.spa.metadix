@@ -24434,7 +24434,7 @@
 <e lm="Cesarea">          <i>Cesarea</i><par n="Afganistán__np"/></e>
 <e lm="Galilea">          <i>Galilea</i><par n="Afganistán__np"/></e>
 <e lm="Cope">            <i>Cope</i><par n="BBC__n"/></e>
-<e lm="Cortes">          <i>Cortes</i><par n="BBC__n"/></e>
+
 <e lm="Cortes Generales" a="GVA">     <i>Cortes<b/>Generales</i><par n="ABC__np"/></e>
 <e lm="Cortes Valencianas" a="GVA">     <i>Cortes<b/>Valencianas</i><par n="ABC__np"/></e>
 <e lm="Cortes de Aragón"><i>Cortes<b/>de<b/>Aragón</i><par n="ABC__np"/></e>
@@ -103944,5 +103944,9 @@
 <e>                      <par n="paresq"/></e>
 <e>                      <par n="pardret"/></e>
 <e>                      <par n="separ"/></e>
-  </section>
+  
+<e lm="Cortes"><p><l>Cortes</l><r>Cortes<s n="n"/><s n="f"/><s n="pl"/></r></p></e>
+<e r="RL" lm="Cortes Valencianas"><p><l>Cortes<b/>Valencianas</l><r>Cortes<b/>Valencianas<s n="n"/><s n="f"/><s n="pl"/></r></p></e>
+<e r="RL" lm="Cortes de Aragón"><p><l>Cortes<b/>de<b/>Aragón</l><r>Cortes<b/>de<b/>Aragón<s n="n"/><s n="f"/><s n="pl"/></r></p></e>
+</section>
 </dictionary>
