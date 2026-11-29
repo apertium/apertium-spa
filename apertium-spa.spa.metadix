@@ -26074,7 +26074,7 @@
 <e lm="apresto">         <i>apresto</i><par n="abismo__n"/></e>
 <e lm="apretón">         <i>apret</i><par n="aluvi/ón__n"/></e>
 <e lm="apretón de manos"><i>apret</i><par n="aluvi/ón__n"/><p><l><b/>de<b/>manos</l><r><g><b/>de<b/>manos</g></r></p></e>
-<e r="LR" lm="apretura"> <i>apretura</i><par n="abeja__n"/></e>
+<e lm="apretura"> <i>apretura</i><par n="abeja__n"/></e>
 <e lm="aprieto">         <i>aprieto</i><par n="abismo__n"/></e>
 <e lm="apriorismo" a="prompsit2uoc"><i>apriorismo</i><par n="abismo__n"/></e>
 <e lm="aprobación">      <i>aprobaci</i><par n="acci/ón__n"/></e>
@@ -26634,6 +26634,7 @@
 <e lm="azabache">        <i>azabache</i><par n="abismo__n"/></e>
 <e lm="azada">           <i>azada</i><par n="abeja__n"/></e>
 <e lm="azafata">         <i>azafata</i><par n="abeja__n"/></e>
+<e lm="azafato"><i>azafato</i><par n="abismo__n"/></e>
 <e lm="azafrán" a="prompsit2adn"><i>azafr</i><par n="adem/án__n"/></e>
 <e lm="azahar">          <i>azahar</i><par n="abril__n"/></e>
 <e lm="azalea" a="prompsit2uoc"><i>azalea</i><par n="abeja__n"/></e>
@@ -26759,7 +26760,7 @@
 <e lm="banjo">           <i>banjo</i><par n="abismo__n"/></e>
 <e lm="banner" a="prompsit"><i>banner</i><par n="abismo__n"/></e>
 <e lm="banquero">        <i>banquer</i><par n="abogad/o__n"/></e>
-<e r="LR" lm="banqueta"> <i>banqueta</i><par n="abeja__n"/></e>
+<e lm="banqueta"> <i>banqueta</i><par n="abeja__n"/></e>
 <e lm="banquete">        <i>banquete</i><par n="abismo__n"/></e>
 <e lm="banquillo">       <i>banquillo</i><par n="abismo__n"/></e>
 <e lm="banquillo de los acusados"><i>banquillo</i><par n="abismo__n"/><p><l><b/>de<b/>los<b/>acusados</l><r><g><b/>de<b/>los<b/>acusados</g></r></p></e>
@@ -27118,7 +27119,7 @@
 <e lm="bolchevique" a="eleka"><i>bolchevique</i><par n="accionista__n"/></e>
 <e lm="bolchevismo" a="prompsit2uoc"><i>bolchevismo</i><par n="abismo__n"/></e>
 <e lm="boletín">         <i>bolet</i><par n="bot/ín__n"/></e>
-<e r="LR" lm="boleto" a="prompsit"><i>boleto</i><par n="abismo__n"/></e>
+<e lm="boleto" a="prompsit"><i>boleto</i><par n="abismo__n"/></e>
 <e lm="bolita" a="eleka"><i>bolita</i><par n="abeja__n"/></e>
 <e lm="boliviano">       <i>bolivian</i><par n="abogad/o__n"/></e>
 <e lm="bollón" a="prompsit2uoc"><i>boll</i><par n="aluvi/ón__n"/></e>
@@ -28253,7 +28254,7 @@
 <e lm="beneficiado">     <i>beneficiad</i><par n="abogad/o__n"/></e>
 <e lm="chispazo">        <i>chispazo</i><par n="abismo__n"/></e>
 <e lm="chiste">          <i>chiste</i><par n="abismo__n"/></e>
-<e r="LR" lm="chistera" a="prompsit2adn"><i>chistera</i><par n="abeja__n"/></e>
+<e lm="chistera" a="prompsit2adn"><i>chistera</i><par n="abeja__n"/></e>
 <e lm="chií">            <i>chií</i><par n="marroquí__n"/></e>
 <e lm="chií">            <i>chií</i><par n="marroquí__adj"/></e>
 <e lm="chiita">          <i>chiita</i><par n="accionista__n"/></e>
@@ -29768,6 +29769,7 @@
 <e lm="debacle">         <i>debacle</i><par n="abeja__n"/></e>
 <e lm="debate">          <i>debate</i><par n="abismo__n"/></e>
 <e lm="debe" a="prompsit"><i>debe</i><par n="atletismo__n"/></e>
+<e r="RL" lm="debe"><i>debe</i><par n="abismo__n"/></e>
 <e lm="deber">           <i>deber</i><par n="abril__n"/></e>
 <e lm="debilidad">       <i>debilidad</i><par n="accesibilidad__n"/></e>
 <e lm="debilitación">    <i>debilitaci</i><par n="acci/ón__n"/></e>
@@ -37816,7 +37818,7 @@
 <e lm="pocilga">         <i>pocilga</i><par n="abeja__n"/></e>
 <e lm="poder">           <i>poder</i><par n="abril__n"/></e>
 <e lm="poderdante">      <i>poderdante</i><par n="accionista__n"/></e>
-<e r="LR" lm="poderío" a="prompsit2adn"><i>poderío</i><par n="abismo__n"/></e>
+<e lm="poderío" a="prompsit2adn"><i>poderío</i><par n="abismo__n"/></e>
 <e lm="podio">           <i>podio</i><par n="abismo__n"/></e>
 <e lm="podología" a="prompsit2uoc"><i>podología</i><par n="abeja__n"/></e>
 <e lm="podredumbre" a="prompsit2uoc"><i>podredumbre</i><par n="abeja__n"/></e>
@@ -38013,7 +38015,7 @@
 <e lm="potenciómetro" a="prompsit2uoc"><i>potenciómetro</i><par n="abismo__n"/></e>
 <e lm="potentado">       <i>potentad</i><par n="abogad/o__n"/></e>
 <e lm="potestad">        <i>potestad</i><par n="accesibilidad__n"/></e>
-<e r="LR" lm="potranco" a="prompsit"><i>potranco</i><par n="abismo__n"/></e>
+<e lm="potranco" a="prompsit"><i>potranco</i><par n="abismo__n"/></e>
 <e lm="potro" a="prompsit"><i>potro</i><par n="abismo__n"/></e>
 <e lm="pozal">           <i>pozal</i><par n="abril__n"/></e>
 <e lm="pozo">            <i>pozo</i><par n="abismo__n"/></e>
@@ -38517,7 +38519,7 @@
 <e lm="péndulo" a="prompsit2adn"><i>péndulo</i><par n="abismo__n"/></e>
 <e lm="péptido" a="eleka"><i>péptido</i><par n="abismo__n"/></e>
 <e lm="pérdida">         <i>pérdida</i><par n="abeja__n"/></e>
-<e r="LR" lm="pérgola">  <i>pérgola</i><par n="abeja__n"/></e>
+<e lm="pérgola">  <i>pérgola</i><par n="abeja__n"/></e>
 <e lm="pértiga">         <i>pértiga</i><par n="abeja__n"/></e>
 <e lm="pésame" a="prompsit2uoc"><i>pésame</i><par n="abismo__n"/></e>
 <e lm="pétalo" a="prompsit2adn"><i>pétalo</i><par n="abismo__n"/></e>
@@ -60872,7 +60874,7 @@
 <e lm="atañer" a="prompsit"><i>atañ</i><par n="vend/er__vblex"/></e>
 <e lm="atemorizar">      <i>atemori</i><par n="abalan/zar__vblex"/></e>
 <e lm="atemorizar">      <p><l>atemorí</l>   <r>atemori</r></p><par n="abalán/zar__vblex"/></e>
-<e r="LR" lm="atemperar"><i>atemper</i><par n="abandon/ar__vblex"/></e>
+<e lm="atemperar"><i>atemper</i><par n="abandon/ar__vblex"/></e>
 <e r="LR" lm="atemperar"><p><l>atempér</l>   <r>atemper</r></p><par n="abandón/ar__vblex"/></e>
 <e lm="atenazar">        <i>atena</i><par n="abalan/zar__vblex"/></e>
 <e lm="atentar">         <i>atent</i><par n="abandon/ar__vblex"/></e>
@@ -62826,7 +62828,7 @@
 <e lm="detener">         <i>det</i><par n="abst/ener__vblex"/></e>
 <e lm="detallar">        <i>detall</i><par n="abandon/ar__vblex"/></e>
 <e lm="detectar">        <i>detect</i><par n="abandon/ar__vblex"/></e>
-<e r="LR" lm="detentar"> <i>detent</i><par n="abandon/ar__vblex"/></e>
+<e lm="detentar"> <i>detent</i><par n="abandon/ar__vblex"/></e>
 <e lm="deteriorar">      <i>deterior</i><par n="abandon/ar__vblex"/></e>
 <e lm="deteriorar">      <p><l>deteriór</l>  <r>deterior</r></p><par n="abandón/ar__vblex"/></e>
 <e lm="determinar">      <i>determin</i><par n="abandon/ar__vblex"/></e>
@@ -66737,7 +66739,7 @@
 <e lm="rehacer">         <i>reh</i><par n="h/acer__vblex"/></e>
 <e lm="rehabilitar">     <i>rehabilit</i><par n="abandon/ar__vblex"/></e>
 <e lm="rehabilitar">     <p><l>rehabilít</l> <r>rehabilit</r></p><par n="abandón/ar__vblex"/></e>
-<e r="LR" lm="rehogar">  <i>rehog</i><par n="aleg/ar__vblex"/></e>
+<e lm="rehogar">  <i>rehog</i><par n="aleg/ar__vblex"/></e>
 <e lm="rehuir">          <i>rehu</i><par n="atribu/ir__vblex"/></e>
 <e lm="rehusar">        <i>rehus</i><par n="rehus/ar__vblex"/></e>
 <e lm="rehusar">        <p><l>rehús</l>    <r>rehus</r></p><par n="rehús/ar__vblex"/></e>
@@ -96373,6 +96375,7 @@
 <e lm="encordar"><i>enc</i><par n="ac/ordar__vblex"/></e>
 <e lm="enmerdar" a="Francho_v2"><i>enmerd</i><par n="abandon/ar__vblex"/></e> <!-- needs new par enmierdo -->
 <e lm="malcriar" a="Francho_v2"><i>malcri</i><par n="cri/ar__vblex"/></e>
+<e lm="malcriar"><p><l>malcrí</l><r>malcri</r></p><par n="alí/ar__vblex"/></e>
 <e lm="abarquillar" a="Francho_v2"><i>abarquill</i><par n="abandon/ar__vblex"/></e>
 <e lm="abichar" a="Francho_v2"><i>abich</i><par n="abandon/ar__vblex"/></e>
 <e lm="abisagrar" a="Francho_v2"><i>abisagr</i><par n="abandon/ar__vblex"/></e>
@@ -98080,7 +98083,8 @@
 <e lm="flato" a="Francho_v2"><i>flato</i><par n="abismo__n"/></e>
 <e lm="frezadero" a="Francho_v2"><i>frezadero</i><par n="abismo__n"/></e>
 <e lm="frunce" a="klara"><i>frunce</i><par n="abismo__n"/></e>
-<e lm="fulano" a="Francho_v2"><i>fulano</i><par n="abismo__n"/></e>
+<e lm="fulano"><i>fulano</i><par n="abismo__n"/></e>
+<e lm="fulana"><i>fulana</i><par n="abeja__n"/></e>
 <e lm="galayo" a="klara"><i>galayo</i><par n="abismo__n"/></e>
 <e lm="gañido " a="Francho_v2"><i>gañido</i><par n="abismo__n"/></e>
 <e lm="garbeo " a="Francho_v2"><i>garbeo</i><par n="abismo__n"/></e>
@@ -103917,6 +103921,13 @@
 <e a="GVA" lm="Yibuti" r="LR">   <p><l>Djibouti</l><r>Yibuti</r></p><par n="Afganistán__np"/></e>
 <e a="GVA" lm="Zaporiyia">       <i>Zaporiyia</i><par n="Afganistán__np"/></e>
 <e a="GVA" lm="Zaporiyia" r="LR"><p><l>Zaporoye</l><r>Zaporiyia</r></p><par n="Afganistán__np"/></e>
+<e lm="nogueral"><i>nogueral</i><par n="abril__n"/></e>
+<e lm="solterón"><i>solter</i><par n="anfitri/ón__n"/></e>
+<e r="RL" lm="enlucido"><i>enlucido</i><par n="abismo__n"/></e>
+<e r="RL" lm="Marieta"><i>Marieta</i><par n="Belén__np"/></e>
+<e r="RL" lm="comer"><i>comer</i><par n="abril__n"/></e>
+<e lm="hacha de mano"><i>hacha</i><par n="abeja__n"/><p><l><b/>de<b/>mano</l><r><g><b/>de<b/>mano</g></r></p></e>
+<e lm="salamanquesa"><i>salamanquesa</i><par n="abeja__n"/></e>
 
 <!-- Expresiones relacionadas con las horas -->
 <e lm="horas">           <i>la<b/></i><par n="horas_numerales(1)"/><par n="horas"/><par n="cuaresma__n"/></e>
