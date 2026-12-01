@@ -1,0 +1,8 @@
+1st December 2026
+* Aragonese translation support update
+  * Added or activated reviewed Spanish entries required by the Aragonese
+    translation pairs, using existing paradigms, including hacha de mano, salamanquesa,
+    nogueral, solterón and generation-only compatibility entries. Reviewed institution
+    plurals. These are targeted lexical updates, not an Aragonese-specific change
+    to the Spanish disambiguation grammar.
+  * Dictionary: 89680 active XML section entries, 508 paradigms; 7 disabled entries excluded.
